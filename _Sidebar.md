@@ -1,4 +1,4 @@
-one
-two
-three
-four
+Setting up a node  
+two  
+three  
+four  
