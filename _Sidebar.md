@@ -1,4 +1,4 @@
-Setting up a node  
+[[Setting up a node|Node]]  
 two  
 three  
 four  
