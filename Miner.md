@@ -18,7 +18,7 @@ MVis-Ethminer can be configured to work with either one or two nodes. See the `-
 
 #### Screen Output ####
 
-![text](wiki/images/positioned_output.png)
+![text](images/positioned_output.png)
 
 #### Limitations ####
 
