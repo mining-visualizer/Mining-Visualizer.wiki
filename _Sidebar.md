@@ -1,4 +1,4 @@
 [[Setting up a node|Node]]  
-two  
+[[Installing the miner|Miner]]  
 three  
 four  
