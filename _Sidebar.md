@@ -1,4 +1,4 @@
 [[Setting up a node|Node]]  
 [[Installing the miner|Miner]]  
-three  
+[[Installing Mining Visualizer (MVis)|MVis]]
 four  
