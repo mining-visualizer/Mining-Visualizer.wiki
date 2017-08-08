@@ -27,4 +27,4 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 
 #### Desktop Widgets ####
 
-Mining Visualizer comes with a set of desktop widgets for both Windows and Mac OS X.  Under Windows, widget support is provided by **Rainmeter**, and the setup instructions are [here](Rainmeter.md).  Under Mac OS X the widgets are provided by **GeekTool**, and the setup instructions can be found [here](GeekTool).
+Mining Visualizer comes with a set of desktop widgets for both Windows and Mac OS X.  Under Windows, widget support is provided by **Rainmeter**, and the setup instructions are [here](Rainmeter).  Under Mac OS X the widgets are provided by **GeekTool**, and the setup instructions can be found [here](GeekTool).
