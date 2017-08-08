@@ -23,7 +23,7 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 
 * Open a web browser to http://localhost:8018/ to access the Web App.
 
-![Rainmeter_in_system_tray](images/web_app_miners.png)
+!Rainmeter_in_system_tray images/web_app_miners.png
 
 #### Desktop Widgets ####
 
