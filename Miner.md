@@ -1,6 +1,6 @@
 # Installing the Miner #
 
-#### TL;DR #### 
+#### Quick Start #### 
 
 * Unzip the [download package](https://github.com/mining-visualizer/MVis-Ethminer) anywhere you like.  
 * Move `ethminer.ini` to either `%LocalAppData%/ethminer` (Windows) or `$HOME/.config/ethminer` (Linux).  Create subfolders as needed.
@@ -18,7 +18,7 @@ MVis-Ethminer can be configured to work with either one or two nodes. See the `-
 
 #### Screen Output ####
 
-![text](images/positioned_output.png)
+![positioned-output](images/positioned_output.png)
 
 MVis-Ethminer uses positioned output to display useful information regarding your mining rig.  The image above shows an example of a mining rig with 3 GPUs.
 
