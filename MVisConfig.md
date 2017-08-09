@@ -23,7 +23,7 @@ To configure Mining Visualizer, click on *Tools / Preferences*.  This can also b
 * **Never Exceed** - Temperature at which GPU throttling will be activated.  Pauses will be inserted into the hashing algorithm to keep the temperature below this value.
 * **Safety Shutdown** - The number of seconds the GPU temperature will be allowed to remain at or above `Never Exceed` before the entire mining rig shuts down.
 * **Hash Faults Alert** - the number of [[hash faults|Miner#screen-output]] from any single GPU, in a 4 hour period, that will trigger an alert.
-* **Test Connection** - perform a simple ping test to verify network communication with a miner.  The miner needs to be running for this to succeed.
+* **Test Connection** - perform a simple ping test to verify network communication with the miner.  The miner needs to be running for this to succeed.
 
 ### Desktop Widget ###
 
@@ -41,19 +41,19 @@ MVis contains an embedded HTTP web server which implements a simple 3 page web a
 
 * **HTTP Port** - the port number the embedded server will be listening on.  Assuming the default value, you would access the web app at http://localhost:8018.  For extra security, consider using a non-standard 5 digit port number, in the range of 10000 - 65535.
 * **Require Login** - if enabled, only authenticated users will be able to access the web app. **SECURITY ALERT** - the password is transmitted from the browser to the server **unencrypted**. I may implement something more secure in the future, but for now that's the way it is.  You can mitigate this substantially by using  SSL encryption.
-* **Use SSL** - this causes the communication link between the browser and the server to be encrypted. You need to supply 3 certificate files, which are provided for you in the `SSL-Certs` subfolder.  (Mac users: right-click on the .app file and select `Show Package Contents` to find the subfolder). You can create your own if you want.  See the Readme file in the SSL-Certs subfolder.  If you enable this option, the web app address changes to https://localhost:8018.
+* **Use SSL** - this causes the communication link between the browser and the server to be encrypted. You need to supply 3 certificate files, which are provided for you in the `SSL-Certs` subfolder.  (Mac users: right-click on the .app file and select `Show Package Contents` to find the subfolder). You can also create your own if you want.    If you enable this option, the web app address changes to https://localhost:8018.  You'll need to install the root CA certificate into your browser.  See the Readme file in the SSL-Certs subfolder for more information.
 
 
 ### Close Hits ###
 
 [[MVis-Ethminer|Miner]] keeps track of hashes computed that were within a certain range of the Target value, and reports them as *Close Hits*. These Close Hits are displayed graphically on the desktop widget and the web app. 
 
-There is a second type of computed hash that the miner reports, called *Work Units*.  They are exactly the same as Close Hits except the difficulty level for Work Units is much lower than that of Close Hits (higher Target).  Work Units are only displayed in the Web App.  Unlike Close Hits, which are graphed individually, Work Units are aggregated into 4 hour timer periods and displayed as a histogram.
+There is a second type of computed hash that the miner reports, called *Work Units*.  They are exactly the same as Close Hits except the difficulty level for Work Units is much lower than that of Close Hits (higher target).  Work Units are only displayed in the Web App.  Unlike Close Hits, which are graphed individually, Work Units are aggregated into 4 hour time periods and displayed as a histogram.
 
 ![Preferences](images/prefs4.png)
 
-* **Close Hit Frequency** - you can specify the average time period between Close Hits, which which defaults to 3 hours.  This indirectly affects the Close Hit difficulty level.
+* **Close Hit Frequency** - you can specify the average time period between Close Hits, which defaults to 3 hours.  This indirectly affects the Close Hit difficulty level.
 * **Graph Scaling** - determines how the Close Hit hash values are scaled for display.  Logarithmic scaling tends to de-emphasize the higher hash values.
-* **Work Unit Frequency** - you can specify the average time period between Work Units, which which defaults to 10 minutes.  This indirectly affects the Close Hit difficulty level.
-* **Miner Label Template** - when Close Hits are displayed on the desktop widget, the hash value (upper 64 bits only) is displayed on the right.  The left hand display can be a combination of the time & date the Close Hit was computed, the mining rig and GPU that found the hash.  For instance, you could enter `#MINER# - #GPU#` to cause the mining rig name and the GPU# to be displayed.
+* **Work Unit Frequency** - you can specify the average time period between Work Units, which defaults to 10 minutes.  This indirectly affects the Work Unit difficulty level.
+* **Miner Label Template** - when Close Hits are displayed on the desktop widget, the hash value (upper 64 bits only) is displayed on the right.  The left hand display can be a combination of the time & date the Close Hit was found, and the mining rig and GPU that found the hash.  For instance, you could enter `#MINER# - #GPU#` to cause the mining rig name and the GPU# to be displayed.
 

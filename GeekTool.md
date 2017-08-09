@@ -12,7 +12,7 @@
 ![Rainmeter_Manage](images/geektool_properties.png)
 
 * In the URL field, enter `/Users/[USER]/.config/MiningVisualizer/GeekTool/network.html`
-* Drag three more **Web** geeklets onto your desktop and fill the fields as follows:
+* Drag three more **Web** geeklets onto your desktop and fill in the fields as follows:
 
 | Name           | URL                                                            |
 |----------------|----------------------------------------------------------------|
@@ -22,3 +22,7 @@
 
 * You can size and position each geeklet using the mouse, but only when the GeekTool program window has the focus.
 * Close GeekTool
+
+#### Customize ####
+
+Geeklets are represented by normal .HTML files, which can be edited if you wish.  However, do not try to edit the ones in `.config/MiningVisualizer/GeekTool`, as they are constantly being overwritten.  The ones you need to modify are in the `MiningVisualizer.app` file.  Right-click on the .app file and select `Show Package Contents` to find the GeekTool subfolder containing the .HTML files.
