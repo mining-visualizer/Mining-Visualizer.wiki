@@ -1,6 +1,6 @@
 # Setting Up a Node #
 
-#### TL;DR #### 
+#### Quick Start #### 
 
 * Start Parity with ...
 ```
