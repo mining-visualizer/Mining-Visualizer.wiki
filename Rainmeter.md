@@ -3,19 +3,29 @@
 
 
 * Download and install the latest stable release of [Rainmeter](https://www.rainmeter.net).
-* After the install wizard is complete, Rainmeter should already be running in your system tray.
+* As you go through the Install Wizard, make sure the following options are checked: 
+	* Launch Rainmeter on startup
+	* Run Rainmeter
+* After the install wizard is complete, Rainmeter will be running in your system tray, and some demo widgets should be showing on your desktop.
 
 ![Rainmeter_in_system_tray](images/rainmeter_tray.png)
 
-* Download and unzip the [MVis download package](https://github.com/mining-visualizer/Mining-Visualizer) anywhere you like.  
-* 
+* Right-click on the Rainmeter icon in your system tray and select **Manage**
+* If you want to remove the demo widgets, expand the `illustro` folder tree until you see the various .ini files.  Click on each one and click **Unload**.
 
-#### Mac OSX ####
-
-
-#### Configuration Details ####
+![Rainmeter_in_system_tray](images/rainmeter_manage1.png)
 
 
-#### Limitations ####
+##### Install MVis Widgets #####
 
-* MVis currently compiles successfully under Linux, but there are various runtime issues.  Hopefully that will be addressed soon.
+* In the Mining Visualizer download package you will find a folder tree with the following structure: `Rainmeter\Skins\MVis`.  Copy the `MVis` folder and all its contents to `%USERPROFILE%\Documents\Rainmeter\Skins`.
+* In Rainmeter, click the **Refresh All** button, and you should see the MVis gauges.
+
+![Rainmeter_in_system_tray](images/rainmeter_manage2.png)
+
+* Expand each of the four folders in turn, click on the `.ini` file and then click the **Load** button.
+* You can click and drag the gauges to position them where you want.
+* If MVis is running, the data may not immediately synchronize.  Select the **Refresh Gauge** command in MVis to display up-to-date data.
+
+
+

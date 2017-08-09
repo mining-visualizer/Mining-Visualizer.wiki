@@ -2,20 +2,18 @@
 
 
 
-* Download and install the latest stable release of [Rainmeter](https://www.rainmeter.net).
-* After the install wizard is complete, Rainmeter should already be running in your system tray.
+* Make sure Mining Visualizer is running.  The first time it runs, it creates the folder `$HOME/.config/MiningVisualizer`.  Confirm that this folder contains a subfolder named `GeekTools`, which should contain some .html files.
+* Download and install the latest version of [GeekTool](https://www.rainmeter.net), and start it up.
+* In the Geeklets section, click on the **Web** icon and drag it to your desktop.
+* A Properties window should appear. In the Name field, enter `MVis_Network`.
+* In the URL field, enter `/Users/[USER]/.config/MiningVisualizer/GeekTool/network.html`
+* Drag three more **Web** geeklets onto your desktop and fill the fields as follows:
 
-![Rainmeter_in_system_tray](images/rainmeter_tray.png)
+| Name           | URL                                                            |
+|----------------|----------------------------------------------------------------|
+| MVis_Activity  | /Users/[USER]/.config/MiningVisualizer/GeekTool/activity.html  |
+| MVis_CloseHits | /Users/[USER]/.config/MiningVisualizer/GeekTool/closehits.html |
+| MVis_Miners    | /Users/[USER]/.config/MiningVisualizer/GeekTool/miners.html    |
 
-* Download and unzip the [MVis download package](https://github.com/mining-visualizer/Mining-Visualizer) anywhere you like.  
-* 
-
-#### Mac OSX ####
-
-
-#### Configuration Details ####
-
-
-#### Limitations ####
-
-* MVis currently compiles successfully under Linux, but there are various runtime issues.  Hopefully that will be addressed soon.
+* You can size and position each geeklet using the mouse, but only when the GeekTool program window has the focus.
+* Close GeekTool
