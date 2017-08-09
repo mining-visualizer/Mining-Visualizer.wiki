@@ -13,7 +13,7 @@
 * Right-click on the Rainmeter icon in your system tray and select **Manage**
 * If you want to remove the demo widgets, expand the `illustro` folder tree until you see the various .ini files.  Click on each one and click **Unload**.
 
-![Rainmeter_in_system_tray](images/rainmeter_manage1.png)
+![Rainmeter_Manage](images/rainmeter_manage1.png)
 
 
 ##### Install MVis Widgets #####
@@ -21,7 +21,7 @@
 * In the Mining Visualizer download package you will find a folder tree with the following structure: `Rainmeter\Skins\MVis`.  Copy the `MVis` folder and all its contents to `%USERPROFILE%\Documents\Rainmeter\Skins`.
 * In Rainmeter, click the **Refresh All** button, and you should see the MVis gauges.
 
-![Rainmeter_in_system_tray](images/rainmeter_manage2.png)
+![Rainmeter](images/rainmeter_manage2.png)
 
 * Expand each of the four folders in turn, click on the `.ini` file and then click the **Load** button.
 * You can click and drag the gauges to position them where you want.
