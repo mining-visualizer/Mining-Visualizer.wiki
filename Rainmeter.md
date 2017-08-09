@@ -1,6 +1,6 @@
 # Installing Rainmeter #
 
-* Download and install the latest stable release of [Rainmeter](https://www.rainmeter.net).  The Install Wizard defaults should be suitable for most people. Specifically, make sure the <i>Launch Rainmeter on Startup</i> and <i>Run Rainmeter</i> options are selected.
+* Download and install the latest stable release of [Rainmeter](https://www.rainmeter.net).  The Install Wizard defaults should be suitable for most people. Specifically, make sure the *Launch Rainmeter on Startup* and *Run Rainmeter* options are selected.
 * After the install wizard is complete, Rainmeter will be running in your system tray, and some demo widgets should be showing on your desktop.
 
 ![Rainmeter_in_system_tray](images/rainmeter_tray.png)
