@@ -13,8 +13,10 @@ MVis contains an embedded HTTP web server which implements a simple 3 page web a
 
 #### Graphs ####
 
-* This shows Solutions, Close Hits and Work Units.
+* This shows Solutions, Close Hits and Work Units.  Close Hits are graphed individually, whereas Work Units are grouped into 4 hour intervals and displayed as a histogram.
+* Solutions and Close Hits are graphed on the left-hand axis, and Work Units are graphed on the right-hand axis.
+* Work Units are only kept for 5 days, Close Hits are kept for 30 days, whereas Solutions are kept indefinitely.
 
 
-![](images/web_app_graph.png)
+![](images/web_app_graph2.png)
 
