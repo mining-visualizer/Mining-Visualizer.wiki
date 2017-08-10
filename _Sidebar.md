@@ -6,3 +6,4 @@ Setting up desktop widgets
 &nbsp;&nbsp;&nbsp;&nbsp;[[GeekTool|GeekTool]]  
 [[Configuring Mining Visualizer|MVisConfig]]
 [[Desktop Widgets|Widgets]]
+[[Web App|WebApp]]

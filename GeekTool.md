@@ -1,4 +1,4 @@
-## GeekTool Widgets ##
+## Installing GeekTool & Widgets ##
 
 * Make sure Mining Visualizer is running.  The first time it runs, it creates the folder `$HOME/.config/MiningVisualizer`.  Confirm that this folder contains a subfolder named `GeekTool`, which should contain some .html files.
 * Download and install the latest version of [GeekTool](https://www.rainmeter.net), and start it up.
