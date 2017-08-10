@@ -13,6 +13,8 @@ MVis contains an embedded HTTP web server which implements a simple 3 page web a
 
 #### Graphs ####
 
-* Most of the information should be pretty self-explanatory.  Note that both the **Work Units** field and the **Hash Faults** field are displaying data for the last 24 hours.
+* This shows Solutions, Close Hits and Work Units.
 
+
+![](images/web_app_graph.png)
 
