@@ -10,5 +10,3 @@ Setting up desktop widgets
 [[Configuring Mining Visualizer|MVisConfig]]  
 [[Desktop Widgets|Widgets]]  
 [[Web App|WebApp]]  
-
-Note: there is also a permanent Table of Contents in the right-hand side panel.
