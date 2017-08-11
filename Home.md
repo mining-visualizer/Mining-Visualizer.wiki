@@ -1,9 +1,8 @@
-### Welcome to the Mining Visualizer wiki! ###
 
 <br>
 <br>
 
-## Contents
+### Contents
 
 [[Setting up a node|Node]]  
 [[Installing the miner|Miner]]  
