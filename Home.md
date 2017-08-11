@@ -1,6 +1,4 @@
 
-<br>
-
 ### Contents
 
 [[Setting up a node|Node]]  
