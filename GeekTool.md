@@ -14,14 +14,20 @@
 * In the URL field, enter `/Users/[USER]/.config/MiningVisualizer/GeekTool/network.html`
 * Drag three more **Web** geeklets onto your desktop and fill in the fields as follows:
 
-| Name           | URL                                                            |
-|----------------|----------------------------------------------------------------|
-| MVis_Activity  | /Users/[USER]/.config/MiningVisualizer/GeekTool/activity.html  |
-| MVis_CloseHits | /Users/[USER]/.config/MiningVisualizer/GeekTool/closehits.html |
-| MVis_Miners    | /Users/[USER]/.config/MiningVisualizer/GeekTool/miners.html    |
+```
+ NAME               URL     
+ ----               ---                                                        
+ MVis_Activity      /Users/[USER]/.config/MiningVisualizer/GeekTool/activity.html  
+ MVis_CloseHits     /Users/[USER]/.config/MiningVisualizer/GeekTool/closehits.html 
+ MVis_Miners        /Users/[USER]/.config/MiningVisualizer/GeekTool/miners.html    
+
+```
 
 * You can size and position each geeklet using the mouse, but only when the GeekTool program window has the focus.
 * Close GeekTool
+* For general information on the information presented in the widgets, please visit the [Desktop Widets](Widgets) page.
+
+<br>
 
 #### Customize ####
 

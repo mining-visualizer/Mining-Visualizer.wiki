@@ -18,6 +18,9 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 
 * If the miner is currently running, click the **Test Connection** button to verify that you have a good network connection with the miner
 * Click Ok, and then close the Preferences dialog. If the mining rig is running, you should see a message in the log view stating that `<Rig_Name> has connected`
+* Visit the [Configuration Page](MVisConfig) for MVis for a full rundown on all the configuration options.
+
+<br>
 
 #### Web App ####
 
@@ -25,6 +28,10 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 
 ![Rainmeter_in_system_tray](images/web_app_miners.png)
 
+* Visit the [Web App](WebApp) page for more information
+
+<br>
+
 #### Desktop Widgets ####
 
-Mining Visualizer comes with a set of desktop widgets for both Windows and Mac OS X.  Under Windows, widget support is provided by **Rainmeter**, and the setup instructions are [here](Rainmeter).  Under Mac OS X the widgets are provided by **GeekTool**, and the setup instructions can be found [here](GeekTool).
+Mining Visualizer comes with a set of desktop widgets for both Windows and Mac OS X.  Under Windows, widget support is provided by **Rainmeter** ([setup instructions](Rainmeter)), and under Mac OS X the widgets are provided by **GeekTool**([setup instructions](GeekTool)).

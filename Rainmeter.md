@@ -1,7 +1,7 @@
 ## Installing Rainmeter & Widgets ##
 
 * Download and install the latest stable release of [Rainmeter](https://www.rainmeter.net).  The Install Wizard defaults should be suitable for most people. Specifically, make sure the *Launch Rainmeter on Startup* and *Run Rainmeter* options are selected.
-* After the install wizard is complete, Rainmeter will be running in your system tray, and some demo widgets should be showing on your desktop.
+* After the install wizard is complete, Rainmeter will be running in your system tray, and some demo widgets (gauges) should be showing on your desktop.
 
 ![Rainmeter_in_system_tray](images/rainmeter_tray.png)
 
@@ -10,6 +10,7 @@
 
 ![Rainmeter_Manage](images/rainmeter_manage1.png)
 
+<br>
 
 #### Install MVis Widgets ####
 
@@ -19,8 +20,9 @@
 ![Rainmeter](images/rainmeter_manage2.png)
 
 * Expand each of the four folders in turn, click on the `.ini` file and then click the **Load** button.
-* You can click and drag the gauges to position them where you want.
+* You should now see the widgets on your desktop. You can position them using click and drag.
 * If MVis is running, the data may not immediately synchronize.  Select the **Refresh Gauge** command in MVis to display up-to-date data.
+* For general information on the information presented in the widgets, please visit the [Desktop Widets](Widgets) page.
 
 
 #### Customize ####

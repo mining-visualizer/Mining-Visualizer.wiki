@@ -30,7 +30,7 @@ MVis contains an embedded HTTP web server which implements a simple 3 page web a
 #### Hash Plots ####
 
 * This allows you to see a scatter plot of real-time, selected hash values from your miner.
-* The purpose of this feature is part educational (what is the miner actually doing), part psychological (provides reassurance that the miner is actually doing something and hasn't just decided to silently quit working and not tell you), and also just because I thought it would be pretty cool!
+* The purpose of this feature is part educational (a nice visual representation of what miners actually do), part psychological (provides reassurance that the miner is still working and hasn't locked up or frozen), and also just because I thought it would look pretty cool!
 * Click on `Start` to begin a 15 second run of hash values.
 * Hash values are scaled down to values between 0.0 and 1.0.
 * The Current Target value (similarly scaled) is shown for reference.

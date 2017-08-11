@@ -15,7 +15,7 @@ In order to solo mine, your miner needs to be in communication with a node in or
 
 You don't need a high-powered PC to run a node -- any regular computer will do. It is actually quite feasible to run a node on one of your mining rigs.  However, it is strongly recommended to install an SSD hard drive to store the blockchain in order to get the best performance.
 
-Configuration instructions will be presented below for **Parity**, with a detailed explanation of command line options. Only the bare minimum commands will be discussed.  For full details on Parity configuration please visit the [wiki](https://github.com/paritytech/parity/wiki/Configuring-Parity).
+Configuration instructions will be presented below for **Parity**, with a detailed explanation of basic required command line options. For full details on Parity configuration please visit the [Parity wiki](https://github.com/paritytech/parity/wiki/Configuring-Parity).
 
 For **Geth**, please see the [configuration page](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options) on their wiki.  The specific command syntax will be different, but the concepts are the same.  
 
@@ -28,11 +28,13 @@ Once it has finished downloading the blockchain, stop it and create a batch file
 
 #### JSON-RPC ####
 
-The miner program needs to communicate with the node using JSON-RPC, even if you plan to use stratum.  JSON-RPC is enabled by default on port 8545, so no action is required unless you want to use a non-default port number.  The necessary CLI flag for that is `--jsonrpc-port 12345`.  Using a non-default port number is highly recommended if you are running *Open* RPC, as it provides an extra layer of security.The maximum port number you can choose is 65535.
+The miner needs to communicate with the node using JSON-RPC, even if you plan to use stratum.  JSON-RPC is enabled by default on port 8545, so no action is required unless you want to use a non-default port number.  The necessary CLI flag for that is `--jsonrpc-port 12345`.  Using a non-default port number is highly recommended if you are running *Open* RPC, as it provides an extra layer of security.The maximum port number you can choose is 65535.
 
  If the node and the miner are on the same computer, it is highly recommended to configure *Closed* RPC, whereby the node will only accept connections from the local machine.  This is accomplished by adding `--jsonrpc-cors localhost` to the command line. 
 
-If, on the other hand, the node needs to be accessed by miners running on other computers, you will need to configure *Open* RPC, by adding `--jsonrpc-hosts all --jsonrpc-interface all` to the command line.  Note that this does present a security risk, but you can largely mitigate it by making sure your node is behind a properly configured firewall, router or other security device.  Also, as mentioned above, using a non-standard port number helps significantly.
+If, on the other hand, the node needs to be accessed by miners running on other computers, you will need to configure *Open* RPC, by adding `--jsonrpc-hosts all --jsonrpc-interface all` to the command line.  Note that this does present a security risk, but you can largely mitigate it by making sure your node is behind a properly configured firewall, router or other security device.  Also, as mentioned above, using a non-standard port number helps.
+
+When running with Open RPC, do not keep large amounts of Ether in any of the Parity wallet accounts.  Make sure you empty your mining reward account regularly.
 
 #### Firewall Ports ####
 
@@ -55,7 +57,7 @@ The CLI flag `--author 0x...` sets the Ethereum account address that mining rewa
 
 As mention above, the miner needs to be in communication with a node in order to receive *work packages*, which basically contain some hashes describing the block that needs to be mined.  The default method of obtaining these packages is for the miner to poll the node repeatedly,  once every 200 milliseconds.  This is often referred to as *getWork*.  That's fine if you only have 1 or 2 miners, but any more and you start putting a significant resource strain on the node.
 
-A better way is to use the *Stratum* protocol, whereby the miners register with the node and then wait for it to send notification messages regarding new work packages.  At the time of this writing, this protocol is only available to solo miners by using Parity.  To activate this protocol, add the CLI flag `--stratum` to your command line.  The default port is 8008.
+A better way is to use the *Stratum* protocol, whereby the miners register with the node and then wait for it to send notification messages when a new work package is available.  Pool miners have been using this for quite some time.  At the time of this writing, this protocol is only available in Parity.  To activate this protocol, add the CLI flag `--stratum` to your command line.  The default port is 8008.
 
 #### Extra Data ####
 
