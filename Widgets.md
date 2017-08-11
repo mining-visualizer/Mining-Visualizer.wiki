@@ -22,7 +22,7 @@
 
 ### Network ###
 
-![](images/widget_network.png)
+![](images/widget_network.gif)
 
 * **Block Number**: current network block number as reported by your node
 * **Block Time** - the amount of time that has passed since a block was mined on the network. (Not just your mining farm).  If more than 2 minutes go by, this line turns red.  It may indicate that your node has fallen behind the rest of the network.
