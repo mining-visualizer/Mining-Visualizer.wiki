@@ -6,8 +6,8 @@
 ```
 parity[.exe] --jsonrpc-hosts all --jsonrpc-interface all --stratum --stratum-interface=0.0.0.0 --author 0x...
 ```
-* This will configure Parity for *Open* RPC. Consider using *Closed* RPC if you can.
-* Consider adding `--extra-data "...; MVis"` to advertise that you're using Mining Visualizer.
+* This will configure Parity for *Open* RPC. Consider using *Closed* RPC if you can
+* Consider adding `--extra-data "...; MVis"` to advertise that you're using Mining Visualizer
 
 #### Introduction ####
 
