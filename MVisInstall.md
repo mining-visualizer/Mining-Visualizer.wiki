@@ -5,7 +5,6 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 #### Install #### 
 
 * Download the `.zip / .tar.gz` file containing the [latest version of MVis](https://github.com/mining-visualizer/Mining-Visualizer) and extract it to a folder of your choice
-* That's it!
 
 #### Setup #### 
 
