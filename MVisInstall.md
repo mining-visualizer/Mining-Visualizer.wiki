@@ -1,11 +1,17 @@
-# Installing Mining Visualizer #
+# Setting Up Mining Visualizer #
 
-Mining Visualizer proper is a GUI app that interfaces with your miners, and drives the desktop widget displays and the Web App.  It is often referred to as MVis.  The installation steps for Windows and Mac OS X are very similar, and are  presented below.  MVis is not currently available on the Linux platform, although hopefully that will change soon.  (The program compiles, but there are some runtime issues) 
+Mining Visualizer proper is a GUI app that interfaces with your miners, and drives the desktop widget displays and the Web App.  It is often referred to as MVis.  It is available for Windows, Mac OS X, and Linux.  The installation & setup steps are very similar for all 3 platforms, and are  presented below.   
+
+#### Install #### 
+
+* Download the `.zip / .tar.gz` file containing the [latest version of MVis](https://github.com/mining-visualizer/Mining-Visualizer) and extract it to a folder of your choice
+* That's it!
 
 #### Setup #### 
 
-* Download the `.zip / .tar.gz` file containing the [latest version of MVis](https://github.com/mining-visualizer/Mining-Visualizer) and extract it to a folder of your choice
-* Double-click **MiningVisualizer** to launch the program
+
+* Double-click **MiningVisualizer** to launch the program. 
+* The first time it runs it will create some config files at `%LocalAppData%/ethminer` when running under Windows, or at `$HOME/.config/ethminer` when running under OSX or Linux. 
 * Select *Tools / Preferences* from the menu
 * Click the green Plus sign to add a new miner
 
@@ -18,7 +24,7 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 
 * If the miner is currently running, click the **Test Connection** button to verify that you have a good network connection with the miner
 * Click Ok, and then close the Preferences dialog. If the mining rig is running, you should see a message in the log view stating that `<Rig_Name> has connected`
-* Visit the [Configuration Page](MVisConfig) for MVis for a full rundown on all the configuration options.
+* Visit the [Configuration Page](MVisConfig) of MVis for a full rundown on all the configuration options.
 
 <br>
 
@@ -34,4 +40,4 @@ Mining Visualizer proper is a GUI app that interfaces with your miners, and driv
 
 #### Desktop Widgets ####
 
-Mining Visualizer comes with a set of desktop widgets for both Windows and Mac OS X.  Under Windows, widget support is provided by **Rainmeter** ([setup instructions](Rainmeter)), and under Mac OS X the widgets are provided by **GeekTool**([setup instructions](GeekTool)).
+Mining Visualizer comes with a set of desktop widgets for both Windows and Mac OS X.  Under Windows, widget support is provided by **Rainmeter** ([setup instructions](Rainmeter)), and under Mac OS X the widget support is provided by **GeekTool** ([setup instructions](GeekTool)).  There is nothing currently available for Linux.  Desktop widgets are possible under Linux using a program called Conky, but no development work has been done in this regard.

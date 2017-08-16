@@ -12,6 +12,127 @@
 
 *MVis-ethminer* is partially configured via command line parameters, and partially by settings in `ethminer.ini`.  Run `ethminer --help` to see which settings are available on the command line.  Have a look inside the .ini file to see what settings can be configured there. (It is fairly well commented).  Some settings can *only* be set on the command line (legacy ones mostly), some settings can *only* be set in the .ini file (newer ones mostly), and some can be set in both.  For the last group, command line settings take precedence over the .ini file settings.
 
+#### Command Line Options ####
+
+```
+Node configuration:
+    -N, --node <host:rpc_port>  Host address and RPC port of your node. (default: 127.0.0.1:8545)
+    -S, --stratum-port <port>  Stratum port of your node (default: disabled).  Setting this option
+        implicitly enables stratum mode, otherwise polling method is used to obtain work packages (ie. getWork)
+    -P, --stratum-pwd <string>  Stratum password (default: disabled)
+    -N2, --node2 <host:rpc_port>  Failover node (default: disabled)
+    -S2, --stratum-port2 <port>  Stratum port of failover node (default: disabled)
+    -P2, --stratum-pwd2 <string>  Stratum password of failover node (default: disabled)
+    -I, --polling-interval <n>  If using getWork (polling) to obtain work packages, check for new work
+        every <n> milliseconds (default: 200). Does not apply to stratum mode (-S).
+    --work-timeout <n> In stratum mode, if more than <n> seconds go by with no new work package, attempt
+        to reconnect, or, if a failover node is available, switch to the failover.  Defaults to 180. Don't
+        set lower than max. avg. block time
+    -R, --farm-retries <n> Number of retries until switch to failover (default: 4)
+
+ Benchmarking mode:
+    -M [<n>],--benchmark [<n>] Benchmark for mining and exit; Optionally specify block number to benchmark
+        against specific DAG.
+    --benchmark-warmup <seconds>  Set the duration of warmup for the benchmark tests (default: 8).
+    --benchmark-trial <seconds>  Set the duration for each trial for the benchmark tests (default: 3).
+    --benchmark-trials <n>  Set the number of benchmark tests (default: 5).
+
+ Mining configuration:
+    -C,--cpu  CPU mining
+    -G,--opencl  When mining use the GPU via OpenCL.
+    --opencl-platform <n>  When mining using -G/--opencl use OpenCL platform n (default: 0).
+    --opencl-device <n>  When mining using -G/--opencl use OpenCL device n (default: 0).
+    --opencl-devices <0 1 ..n> Select which OpenCL devices to mine on. Default is to use all
+    -t, --mining-threads <n> Limit number of CPU/GPU miners to n (default: use everything available on selected platform)
+    --allow-opencl-cpu  Allows CPU to be considered as an OpenCL device if the OpenCL platform supports it.
+    --list-devices List the detected OpenCL/CUDA devices and exit. Should be combined with -G or -U flag
+    -L, --dag-load-mode <mode> DAG generation mode.
+            parallel    - load DAG on all GPUs at the same time (default)
+            sequential  - load DAG on GPUs one after another. Use this when the miner crashes during DAG generation
+            single <n>  - generate DAG on device n, then copy to other devices
+    --cl-extragpu-mem <n> Set the memory (in MB) you believe your GPU requires for stuff other than mining. default: 0
+    --cl-local-work <n> Set the OpenCL local work size. Default is 128
+    --cl-work-multiplier <n> This setting times cl-local-work equals the number of hashes computed per kernel run (ie. global 
+       work size). (Default: 8192)
+
+ Miscellaneous Options:
+    --export-dag <n>  - Generate DAG for block <n> and save as file in executable folder 
+    --verify-dag      - Spot check DAG entries 
+    --config <FileSpec>  - Full path to an INI file containing program options. Windows default: %LocalAppData%/ethminer/ethminer.ini 
+                           Linux default: $HOME/.config/ethminer/ethminer.ini.  If this option is specified,  it must appear before 
+                           all others. General Options:
+    -V,--version  Show the version and exit.
+    -h,--help  Show this help message and exit.
+```
+
+#### INI File Settings
+
+```ini
+
+;--------------------------------------------------------
+[General]
+
+; Random or Linear.  Specifies how to generate the starting nonce for each kernel run. Legacy (and current default) 
+; behavior was to simply increment the last nonce from the previous kernel run by one.  When set to Random, a random
+; number generator is used to determine the starting nonce for each kernel run.  Note: within a kernel run, nonces are
+; always incremented in a linear fashion.
+NonceGeneration=Linear
+
+;--------------------------------------------------------
+[Node]
+
+; IP and RPC port of your primary node.  Note that RPC is required even if you are using stratum.
+; Defaults to 127.0.0.1 and 8545
+Host=127.0.0.1
+RPCPort=8545
+
+; Port used for stratum protocol.  Commenting this out activates getWork mode (polling).
+StratumPort=8008
+
+; Password for stratum protocol
+;StratumPwd=abcd
+
+;--------------------------------------------------------
+[Node2]
+
+; Secondary (failover) node, if you have one. Default is disabled.
+;Host=127.0.0.1
+;RPCPort=8545
+;StratumPort=8008
+;StratumPwd=abc
+
+
+;--------------------------------------------------------
+[Network]
+
+; UDP port ethminer listens on for connections from MVis
+UdpListen=5225
+
+; MVis needs to supply this password in order to be able to connect to this mining rig.
+; Leave blank to disable passwords.
+UdpPassword=
+
+
+;--------------------------------------------------------
+[ThermalProtection]
+
+; Temperature provider ('amd_adl' or 'speedfan')
+TempProvider=amd_adl
+
+; These settings are normally adjusted using the MVis GUI app.  It is not recommended to 
+; change them here.
+
+; Default temperature at which GPU throttling is activated. This applies to all GPUs on this mining rig.
+; Note: throttling occurs at the hashing level, not the driver level.
+ThrottleTemp=80
+
+; Number of seconds after which the entire mining rig will shutdown if one or more GPUs
+; remain at or above ThrottleTemp.
+ShutDown=20
+
+
+```
+
 #### Failover Nodes ####
 
 *MVis-ethminer* can be configured to work with either one or two nodes. See the `-N` and `-N2` options.  If the first node becomes unresponsive, the miner will automatically switch to the failover node.
