@@ -55,7 +55,7 @@ MVis contains an embedded HTTP web server which implements a simple 3 page web a
 
 ### Close Hits ###
 
-[[*MVis-ethminer*|Miner]] keeps track of hashes computed that were within a certain range of the Target value, and reports them as *Close Hits*. These Close Hits are displayed graphically on the desktop widget and in the web app. 
+[[MVis-ethminer|Miner]] keeps track of hashes computed that were within a certain range of the Target value, and reports them as *Close Hits*. These Close Hits are displayed graphically on the desktop widget and in the web app. 
 
 There is a second type of computed hash that the miner reports, that are called *Work Units*.  They are exactly the same as Close Hits except the difficulty level for Work Units is much lower than that of Close Hits (the target is higher).  Work Units are only displayed in the Web App.  Unlike Close Hits, which are graphed individually, Work Units are aggregated into 4 hour time periods and displayed as a histogram.
 
