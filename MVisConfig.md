@@ -66,3 +66,25 @@ There is a second type of computed hash that the miner reports, that are called 
 * **Work Unit Frequency** - you can specify the average time period between Work Units, which defaults to 10 minutes.  This indirectly affects the Work Unit difficulty level.
 * **Miner Label Template** - when Close Hits are displayed on the desktop widget, the hash value (upper 64 bits only) is displayed on the right.  The left hand part of the display can be a combination of the time & date the Close Hit was found, and the mining rig and GPU that found the hash.  For instance, you could enter `#MINER# - #GPU#` to cause the mining rig name and the GPU# to be displayed.
 
+
+<br>
+
+### Alerts ###
+
+Alerts are triggered by the following conditions:
+
+*  discrepancies in the number of miners/GPUs currently online and reporting work
+*  hash rate abnormalities
+*  GPU temperature deviations
+*  Excessive hash faults
+
+![Preferences](images/prefs5.png)
+
+<br>
+
+* You can specify what action should be taken when an alert occurs. Possible options are an executable program, a batch / script file, or a URL to be pinged using GET.  URLs need to be fully specified, including the proper `http://` or `https://` prefix.
+
+* Of course for this to be effective, Mining Visualizer needs to be running 24/7.
+
+
+
