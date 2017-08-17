@@ -80,7 +80,6 @@ Alerts are triggered by the following conditions:
 
 ![Preferences](images/prefs5.png)
 
-<br>
 
 * You can specify what action should be taken when an alert occurs. Possible options are an executable program, a batch / script file, or a URL to be pinged using GET.  URLs need to be fully specified, including the proper `http://` or `https://` prefix.
 
