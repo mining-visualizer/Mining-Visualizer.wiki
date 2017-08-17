@@ -78,7 +78,7 @@ Alerts are triggered by the following conditions:
 *  GPU temperature deviations
 *  Excessive hash faults
 
-[Preferences](images/prefs5.png)
+![Preferences](images/prefs5.png)
 
 <br>
 
