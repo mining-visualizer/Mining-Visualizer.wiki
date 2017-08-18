@@ -16,51 +16,63 @@
 
 ```
 Node configuration:
-    -N, --node <host:rpc_port>  Host address and RPC port of your node. (default: 127.0.0.1:8545)
-    -S, --stratum-port <port>  Stratum port of your node (default: disabled).  Setting this option
-        implicitly enables stratum mode, otherwise polling method is used to obtain work packages (ie. getWork)
+    -N, --node <host:rpc_port>  Host address and RPC port of your node. 
+        (default: 127.0.0.1:8545)
+    -S, --stratum-port <port>  Stratum port of your node (default: disabled).  Setting 
+        this option implicitly enables stratum mode, otherwise polling method is used 
+        to obtain work packages (ie. getWork)
     -P, --stratum-pwd <string>  Stratum password (default: disabled)
     -N2, --node2 <host:rpc_port>  Failover node (default: disabled)
     -S2, --stratum-port2 <port>  Stratum port of failover node (default: disabled)
     -P2, --stratum-pwd2 <string>  Stratum password of failover node (default: disabled)
-    -I, --polling-interval <n>  If using getWork (polling) to obtain work packages, check for new work
-        every <n> milliseconds (default: 200). Does not apply to stratum mode (-S).
-    --work-timeout <n> In stratum mode, if more than <n> seconds go by with no new work package, attempt
-        to reconnect, or, if a failover node is available, switch to the failover.  Defaults to 180. Don't
-        set lower than max. avg. block time
+    -I, --polling-interval <n>  If using getWork (polling) to obtain work packages, check 
+        for new work every <n> milliseconds (default: 200). Does not apply to stratum 
+        mode (-S).
+    --work-timeout <n> In stratum mode, if more than <n> seconds go by with no new work 
+        package, attempt to reconnect, or, if a failover node is available, switch to 
+        the failover.  Defaults to 180. Don't set lower than max. avg. block time
     -R, --farm-retries <n> Number of retries until switch to failover (default: 4)
 
  Benchmarking mode:
-    -M [<n>],--benchmark [<n>] Benchmark for mining and exit; Optionally specify block number to benchmark
-        against specific DAG.
-    --benchmark-warmup <seconds>  Set the duration of warmup for the benchmark tests (default: 8).
-    --benchmark-trial <seconds>  Set the duration for each trial for the benchmark tests (default: 3).
+    -M [<n>],--benchmark [<n>] Benchmark for mining and exit; Optionally specify block 
+        number to benchmark against specific DAG.
+    --benchmark-warmup <seconds>  Set the duration of warmup for the benchmark tests 
+      (default: 8).
+    --benchmark-trial <seconds>  Set the duration for each trial for the benchmark tests
+      (default: 3).
     --benchmark-trials <n>  Set the number of benchmark tests (default: 5).
 
  Mining configuration:
     -C,--cpu  CPU mining
     -G,--opencl  When mining use the GPU via OpenCL.
+    --cl-local-work <n> Set the OpenCL local work size. Default is 128
+    --cl-work-multiplier <n> This setting times cl-local-work equals the number 
+       of hashes computed per kernel run (ie. global work size). (Default: 8192)
     --opencl-platform <n>  When mining using -G/--opencl use OpenCL platform n (default: 0).
     --opencl-device <n>  When mining using -G/--opencl use OpenCL device n (default: 0).
-    --opencl-devices <0 1 ..n> Select which OpenCL devices to mine on. Default is to use all
-    -t, --mining-threads <n> Limit number of CPU/GPU miners to n (default: use everything available on selected platform)
-    --allow-opencl-cpu  Allows CPU to be considered as an OpenCL device if the OpenCL platform supports it.
-    --list-devices List the detected OpenCL/CUDA devices and exit. Should be combined with -G or -U flag
+    --opencl-devices <0 1 ..n> Select which OpenCL devices to mine on. Default: all
+    -t, --mining-threads <n> Limit number of CPU/GPU miners to n (default: all)
+    --allow-opencl-cpu  Allows CPU to be considered as an OpenCL device if 
+      the OpenCL platform supports it.
+    --list-devices List the detected OpenCL/CUDA devices and exit. Should be 
+      combined with -G or -U flag
     -L, --dag-load-mode <mode> DAG generation mode.
             parallel    - load DAG on all GPUs at the same time (default)
-            sequential  - load DAG on GPUs one after another. Use this when the miner crashes during DAG generation
+            sequential  - load DAG on GPUs one after another. Use this when the 
+                          miner crashes during DAG generation
             single <n>  - generate DAG on device n, then copy to other devices
-    --cl-extragpu-mem <n> Set the memory (in MB) you believe your GPU requires for stuff other than mining. default: 0
-    --cl-local-work <n> Set the OpenCL local work size. Default is 128
-    --cl-work-multiplier <n> This setting times cl-local-work equals the number of hashes computed per kernel run (ie. global 
-       work size). (Default: 8192)
+    --cl-extragpu-mem <n> Set the memory (in MB) you believe your GPU requires 
+       for stuff other than mining. default: 0
 
  Miscellaneous Options:
     --export-dag <n>  - Generate DAG for block <n> and save as file in executable folder 
     --verify-dag      - Spot check DAG entries 
-    --config <FileSpec>  - Full path to an INI file containing program options. Windows default: %LocalAppData%/ethminer/ethminer.ini 
-                           Linux default: $HOME/.config/ethminer/ethminer.ini.  If this option is specified,  it must appear before 
-                           all others. General Options:
+    --config <FileSpec>  - Full path to an INI file containing program options. 
+       Windows default: %LocalAppData%/ethminer/ethminer.ini.  
+       Linux default: $HOME/.config/ethminer/ethminer.ini.  If this option is 
+       specified, it must appear before all others.
+ 
+General Options:
     -V,--version  Show the version and exit.
     -h,--help  Show this help message and exit.
 ```
@@ -72,17 +84,18 @@ Node configuration:
 ;--------------------------------------------------------
 [General]
 
-; Random or Linear.  Specifies how to generate the starting nonce for each kernel run. Legacy (and current default) 
-; behavior was to simply increment the last nonce from the previous kernel run by one.  When set to Random, a random
-; number generator is used to determine the starting nonce for each kernel run.  Note: within a kernel run, nonces are
-; always incremented in a linear fashion.
+; Random or Linear.  Specifies how to generate the starting nonce for each kernel run. 
+; Legacy (and current default) behavior was to simply increment the last nonce from the 
+; previous kernel run by one.  When set to Random, a random number generator is used 
+; to determine the starting nonce for each kernel run.  Note: within a kernel run, 
+; nonces are always incremented in a linear fashion.
 NonceGeneration=Linear
 
 ;--------------------------------------------------------
 [Node]
 
-; IP and RPC port of your primary node.  Note that RPC is required even if you are using stratum.
-; Defaults to 127.0.0.1 and 8545
+; IP and RPC port of your primary node.  Note that RPC is required even if you are 
+;using stratum.  Defaults to 127.0.0.1 and 8545
 Host=127.0.0.1
 RPCPort=8545
 
@@ -119,11 +132,11 @@ UdpPassword=
 ; Temperature provider ('amd_adl' or 'speedfan')
 TempProvider=amd_adl
 
-; These settings are normally adjusted using the MVis GUI app.  It is not recommended to 
+; These settings are normally adjusted using the MVis program.  It is not recommended to 
 ; change them here.
 
-; Default temperature at which GPU throttling is activated. This applies to all GPUs on this mining rig.
-; Note: throttling occurs at the hashing level, not the driver level.
+; Default temperature at which GPU throttling is activated. This applies to all GPUs 
+; on this mining rig. Note: throttling occurs at the hashing level, not the driver level.
 ThrottleTemp=80
 
 ; Number of seconds after which the entire mining rig will shutdown if one or more GPUs
@@ -150,10 +163,10 @@ ShutDown=20
 * **Block  time**: the number of minutes:seconds since the last block was mined on the network, as reported by your node.
 * **Target**: the upper 64 bits of the current network Target, sometimes referred to as the *Boundary*.  If your miner finds a hash value *lower* than the target, you will become the miner of the next block, and receive the appropriate reward.  This is sometimes referred to in MVis documentation as finding a *solution*.   The target value is inversely proportional to the network difficulty level, according to the formula `Target64 = 2^64 / Difficulty`
 * **Best Hash**: the upper 64 bits of the best hash found by this mining rig, since the last block mined by this rig or any other rig in your mining operation. Remember, lower is better.
-* **Work Units**: the number of work units *found* by this mining rig.  A work unit is similar to a 'share' in pool mining, except there's no reward.  It is a solution found for a target value that has been adjusted according to the hashing power of your mining rig. Using default settings, you should expect to see 6 work units per hour / per GPU.
+* **Work Units**: the number of work units found by this mining rig.  A work unit is similar to a *share* in pool mining, except there's no reward.  It is a solution found for a target value that has been adjusted according to the hashing power of your mining rig. Using default settings, you should expect to see 6 work units per hour / per GPU, on average.
 * **Last**: the upper 64 bits of the last work unit found by this mining rig
 * **Solutions**: the number of solutions found (blocks mined) by this mining rig during the current mining run.
-* **Hash faults**: the number of hash faults that have been detected per GPU during this mining run. A hash fault occurs when a hash value computed by the GPU does not match the hash value computed by the CPU.  Of course not every hash value is checked this way.  Only 1 hash value per kernel run is checked.  So depending on your settings, that means about 10 - 20 hashes are checked *per second*.  Note that this is a **much higher** frequency of checking compared to the original Genoil miner,  so don't be surprised if you see more hash faults than you are used to.  Hash faults can be caused by excessive overclocking, overheating, faulty or low quality components, as well an any number of other things.
+* **Hash faults**: the number of hash faults that have been detected per GPU during this mining run. A hash fault occurs when a hash value computed by the GPU does not match the hash value computed by the CPU.  One hash value per kernel run is checked.  So depending on your settings, that means about 10 - 20 hashes are checked *per second*.  Note that this is a **much higher** frequency of checking compared to the original Genoil miner,  so don't be surprised if you see more hash faults than you are used to.  Hash faults can be caused by excessive overclocking, overheating, faulty or low quality components, as well an any number of other things.
 
 
 #### Limitations ####

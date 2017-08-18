@@ -1,6 +1,6 @@
 ## Web App ##
 
-MVis contains an embedded HTTP web server which implements a simple 3 page web app to display information pertaining to your mining operation.
+MVis contains an embedded HTTP web server which implements a 3 page web app to display information pertaining to your mining operation.
 
 #### Mining Rigs ####
 

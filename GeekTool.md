@@ -31,4 +31,4 @@
 
 #### Customize ####
 
-Geeklets are represented by normal .HTML files, which can be edited if you wish.  However, do not try to edit the ones in `.config/MiningVisualizer/GeekTool`, as they are constantly being overwritten.  The ones you need to modify are in the `MiningVisualizer.app` file.  Right-click on the .app file and select `Show Package Contents` to find the GeekTool subfolder containing the .HTML files.
+Geeklets are represented by normal .HTML files, which can be edited if you wish.  However, do not try to edit the ones in `.config/MiningVisualizer/GeekTool`, as they are constantly being overwritten.  The ones you need to modify are in the `MiningVisualizer.app`.  Right-click on the .app file and select `Show Package Contents` to find the GeekTool subfolder containing the .HTML files.

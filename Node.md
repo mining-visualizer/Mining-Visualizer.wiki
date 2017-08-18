@@ -13,9 +13,9 @@ parity[.exe] --jsonrpc-hosts all --jsonrpc-interface all --stratum --stratum-int
 
 In order to solo mine, your miner needs to be in communication with a node in order to receive *work packages*, and to submit *solutions* when you mine a block. The two most common nodes are [Parity](https://parity.io) and [Geth](https://github.com/ethereum/go-ethereum).  If you have a small mining farm, either will do, but if you have more than 2 or 3 mining rigs you should definitely use Parity due to its support for the stratum protocol.
 
-You don't need a high-powered PC to run a node -- any regular computer will do. It is actually quite feasible to run a node on one of your mining rigs.  However, it is strongly recommended to install an SSD hard drive to store the blockchain in order to get the best performance.
+You don't need a high-powered PC to run a node -- any regular computer will do. It is actually quite feasible to run a node on one of your mining rigs.  However, it is strongly recommended to install an SSD hard drive in order to get the best performance.
 
-Configuration instructions will be presented below for **Parity**, with a detailed explanation of basic required command line options. For full details on Parity configuration please visit the [Parity wiki](https://github.com/paritytech/parity/wiki/Configuring-Parity).
+Configuration instructions will be presented below for **Parity**, with a detailed explanation of the basic required command line options. For full details on Parity configuration please visit the [Parity wiki](https://github.com/paritytech/parity/wiki/Configuring-Parity).
 
 For **Geth**, please see the [configuration page](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options) on their wiki.  The specific command syntax will be different, but the concepts are the same.  
 
@@ -45,7 +45,7 @@ The following points may be helpful:
 * Create a new Inbound Rule
 * Programs and Services : specify the Parity executable
 * Protocol : TCP
-* Local Port : either enter the specific port you chose above, or for more relaxed security, specify "All Ports"
+* Local Port : enter the specific port number you chose above
 * Remote Port : All Ports
 
 
@@ -55,9 +55,9 @@ The CLI flag `--author 0x...` sets the Ethereum account address that mining rewa
 
 #### Stratum vs getWork ####
 
-As mention above, the miner needs to be in communication with a node in order to receive *work packages*, which basically contain some hashes describing the block that needs to be mined.  The default method of obtaining these packages is for the miner to poll the node repeatedly,  once every 200 milliseconds.  This is often referred to as *getWork*.  That's fine if you only have 1 or 2 miners, but any more and you start putting a significant resource strain on the node.
+As mention above, the miner needs to be in communication with a node in order to receive *work packages*, which basically contain some hashes describing the block that needs to be mined.  The default method of obtaining these packages is for the miner to poll the node repeatedly,  once every 200 milliseconds.  This is often referred to as *getWork*.  That's fine if you only have 1 or 2 mining rigs, but any more and you start putting a significant communication strain on the node.
 
-A better way is to use the *Stratum* protocol, whereby the miners register with the node and then wait for it to send notification messages when a new work package is available.  Pool miners have been using this for quite some time.  At the time of this writing, this protocol is only available in Parity.  To activate this protocol, add the CLI flag `--stratum` to your command line.  The default port is 8008.
+A better way is to use the *Stratum* protocol, whereby the miners register with the node and then waits for it to send notification messages when a new work package is available.  Pool miners have been using this for quite some time.  At the time of this writing, this protocol is only available in Parity.  To activate this protocol, add the CLI flag `--stratum` to your command line.  The default port is 8008.
 
 #### Extra Data ####
 

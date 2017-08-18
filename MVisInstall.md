@@ -1,16 +1,16 @@
 # Setting Up Mining Visualizer #
 
-Mining Visualizer proper is a GUI app that interfaces with your miners, and drives the desktop widget displays and the Web App.  It is often referred to as MVis.  It is available for Windows, Mac OS X, and Linux.  The installation & setup steps are very similar for all 3 platforms, and are  presented below.   
+Mining Visualizer proper is a program that interfaces with your miners, and drives the desktop widget displays and the Web App.  It is often referred to as MVis.  It is available for Windows, Mac OS X, and Linux.  The installation & setup steps are very similar for all 3 platforms, and are  presented below.   
 
 #### Install #### 
 
 * Download the `.zip / .tar.gz` file containing the [latest version of MVis](https://github.com/mining-visualizer/Mining-Visualizer) and extract it to a folder of your choice
+* The first time it runs it will create some config files at `%LocalAppData%/ethminer` when running under Windows, or at `$HOME/.config/ethminer` when running under OSX or Linux. 
 
 #### Setup #### 
 
 
 * Double-click **MiningVisualizer** to launch the program. 
-* The first time it runs it will create some config files at `%LocalAppData%/ethminer` when running under Windows, or at `$HOME/.config/ethminer` when running under OSX or Linux. 
 * Select *Tools / Preferences* from the menu
 * Click the green Plus sign to add a new miner
 

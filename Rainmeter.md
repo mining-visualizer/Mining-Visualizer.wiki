@@ -27,6 +27,6 @@
 
 #### Customize ####
 
-Rainmeter widgets are represented by .INI text files which you can edit if you wish.  Some easy customization's can be found in `Rainmeter\Skins\MVis\@Resources\Common.inc`.  You can change fonts, sizes, alert colors, etc.  The `@Resources` folder also contains some alternate backgrounds that you can use, or create your own.  See the [Rainmeter documentation](https://www.rainmeter.net) for details.
+Rainmeter widgets are defined by .INI text files which you can edit if you wish.  Some easy customization's can be found in `Rainmeter\Skins\MVis\@Resources\Common.inc`.  You can change fonts, sizes, alert colors, etc.  The `@Resources` folder also contains some alternate backgrounds that you can use, or you can create your own.  See the [Rainmeter documentation](https://www.rainmeter.net) for details.
 
 Every time you make a change, you need to use the Rainmeter command **Refresh All** (or just refresh the specific gauge) in order to see your changes.  You may also need to select the Mining Visualizer command **Refresh Gauge**.

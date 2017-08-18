@@ -43,7 +43,7 @@ For general information on the information presented in the widgets, please visi
 
 ### Web App ###
 
-MVis contains an embedded HTTP web server which implements a simple 3 page web app to display information pertaining to your mining operation.  **SECURITY ALERT** : The code for this server  has **not** been audited for security.  Make absolutely certain that you only use this behind a properly configured firewall / router. If you choose to open up the necessary ports in your firewall so you can access this web app remotely, and thereby expose this server to the *entire internet*, **you take full responsibility for any adverse incursions that may occur.** 
+MVis contains an embedded HTTP web server which implements a 3 page web app to display information pertaining to your mining operation.  **SECURITY ALERT** : The code for this server  has **not** been audited for security.  Make absolutely certain that you only use this behind a properly configured firewall / router. If you choose to open up the necessary ports in your firewall so you can access this web app remotely, and thereby expose this server to the *entire internet*, **you take full responsibility for any adverse incursions that may occur.** 
 
 ![Preferences](images/prefs3.png)
 
@@ -57,13 +57,13 @@ MVis contains an embedded HTTP web server which implements a simple 3 page web a
 
 [[MVis-ethminer|Miner]] keeps track of hashes computed that were within a certain range of the Target value, and reports them as *Close Hits*. These Close Hits are displayed graphically on the desktop widget and in the web app. 
 
-There is a second type of computed hash that the miner reports, that are called *Work Units*.  They are exactly the same as Close Hits except the difficulty level for Work Units is much lower than that of Close Hits (the target is higher).  Work Units are only displayed in the Web App.  Unlike Close Hits, which are graphed individually, Work Units are aggregated into 4 hour time periods and displayed as a histogram.
+There is a second type of computed hash that the miner reports, called *Work Units*.  They are exactly the same as Close Hits except the difficulty level for Work Units is much lower than that of Close Hits (the target is higher).  Work Units are only displayed in the Web App.  Unlike Close Hits, which are graphed individually, Work Units are aggregated into 4 hour time periods and displayed as a histogram.
 
 ![Preferences](images/prefs4.png)
 
-* **Close Hit Frequency** - you can specify the average time period between Close Hits, which defaults to 3 hours.  This indirectly affects the Close Hit difficulty level.
+* **Close Hit Frequency** - you can specify the average time period between Close Hits.  The difficulty level is then adjusted to try to achieve this rate.
 * **Graph Scaling** - determines how the Close Hit hash values are scaled for display.  Logarithmic scaling tends to de-emphasize the higher hash values.
-* **Work Unit Frequency** - you can specify the average time period between Work Units, which defaults to 10 minutes.  This indirectly affects the Work Unit difficulty level.
+* **Work Unit Frequency** - you can specify the average time period between Work Units, which defaults to 10 minutes.  The difficulty level is then adjusted to try to achieve this rate.
 * **Miner Label Template** - when Close Hits are displayed on the desktop widget, the hash value (upper 64 bits only) is displayed on the right.  The left hand part of the display can be a combination of the time & date the Close Hit was found, and the mining rig and GPU that found the hash.  For instance, you could enter `#MINER# - #GPU#` to cause the mining rig name and the GPU# to be displayed.
 
 
