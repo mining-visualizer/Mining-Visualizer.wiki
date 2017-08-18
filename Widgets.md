@@ -25,7 +25,7 @@
 ![](images/widget_network.gif)
 
 * **Block Number**: current network block number as reported by your node
-* **Block Time** - the amount of time that has passed since a block was mined on the network. (Not just your mining farm).  If more than 2 minutes go by, this line turns red.  It may indicate that your node has fallen behind the rest of the network.  (With the recent increase in the average block time, 2 minutes might be too short.  [Click here](BlockTime) for instructions to adjust this.)
+* **Block Time** - the amount of time that has passed since a block was mined on the network. (Not just your mining farm).  If more than 3 minutes go by, this line turns red.  It may indicate that your node has fallen behind the rest of the network.  As the ice age slowly comes into effect, the average block time is gradually increasing.  At some point, 3 minutes might be too short, resulting in unnecessary alerts.  [Click here](BlockTime) for instructions to adjust this.
 * **Peer Count** - the number of other nodes that your node is in communication with.
 * **Balance** - the current balance of your mining account, in Ethers.  This line will cycle through one of five colors every time you mine a block, to give you an easy-to-see visual indicator of this event.
 

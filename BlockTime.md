@@ -1,6 +1,6 @@
 # Block Time Alert #
 
-The block time alert in Mining Visualizer is hard coded to 2 minutes, however this might be too short given the recent increase in average block time.  It is possible, however, to change this:
+The block time alert in Mining Visualizer is hard coded to 3 minutes, however this might be too short given the recent increase in average block time.  It is possible, however, to change this:
 
 * **Rainmeter** : 
 	* Open the file `%USERPROFILE%\Documents\Rainmeter\Skins\MVis\@Resources\MVis.lua`
