@@ -46,8 +46,8 @@ Node configuration:
     -C,--cpu  CPU mining
     -G,--opencl  When mining use the GPU via OpenCL.
     --cl-local-work <n> Set the OpenCL local work size. Default is 128
-    --cl-work-multiplier <n> This setting times cl-local-work equals the number 
-       of hashes computed per kernel run (ie. global work size). (Default: 8192)
+    --cl-work-multiplier <n> This value multiplied by the cl-local-work value equals 
+       the number of hashes computed per kernel run (ie. global work size). (Default: 8192)
     --opencl-platform <n>  When mining using -G/--opencl use OpenCL platform n (default: 0).
     --opencl-device <n>  When mining using -G/--opencl use OpenCL device n (default: 0).
     --opencl-devices <0 1 ..n> Select which OpenCL devices to mine on. Default: all
