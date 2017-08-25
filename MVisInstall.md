@@ -1,6 +1,6 @@
 # Setting Up Mining Visualizer #
 
-Mining Visualizer proper is a program that interfaces with your miners, and drives the desktop widget displays and the Web App.  It is often referred to as MVis.  It is available for Windows, Mac OS X, and Linux.  The installation & setup steps are very similar for all 3 platforms, and are  presented below.   
+Mining Visualizer is a program that monitors your miners, and drives the desktop widgets and the Web App.  It is often referred to as *MVis*.  It would normally be installed on your desktop computer.  It is available for Windows, Mac OS X, and Linux.  The installation & setup steps are very similar for all 3 platforms, and are  presented below.   
 
 #### Install #### 
 
@@ -31,7 +31,7 @@ Mining Visualizer proper is a program that interfaces with your miners, and driv
 
 * Open a web browser to http://localhost:8018/ to access the Web App.
 
-![Rainmeter_in_system_tray](images/web_app_miners.png)
+![Rainmeter_in_system_tray](images/web_app_miners2.png)
 
 * Visit the [Web App](WebApp) page for more information
 
